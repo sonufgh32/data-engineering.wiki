@@ -23,6 +23,7 @@
 
 # 🧱 Table Formats
 - [[Delta Table Format]]
+  - [[Databricks Delta Lake]]
   - [[Apache Iceberg]]
   - [[Apache Hudi]]
 - [[Parquet Tables]]
