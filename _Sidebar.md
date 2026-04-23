@@ -2,7 +2,6 @@
 
 ## 🧭 Overview
 - [[Home]]
-- [[Data Engineering Architecture]]
 
 ---
 
