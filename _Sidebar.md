@@ -22,8 +22,8 @@
 - [[Lakehouse Architecture]]
 
 # 🧱 Table Formats
-- [[Delta Table]]
-- [[Apache Iceberg]]
-- [[Apache Hudi]]
+- [[Delta Table Format]]
+  - [[Apache Iceberg]]
+  - [[Apache Hudi]]
 - [[Parquet Tables]]
 - [[Managed vs External Tables]]
