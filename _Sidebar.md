@@ -6,11 +6,11 @@
 ---
 
 🏗️ Core Concepts
-[[ETL vs ELT]]
-[[Data Pipelines]]
-[[Batch Processing]]
-[[Real-Time Streaming]]
-[[Data Modeling]]
+- [[ETL vs ELT]]
+- [[Data Pipelines]]
+- [[Batch Processing]]
+- [[Real-Time Streaming]]
+- [[Data Modeling]]
 
 ---
 
