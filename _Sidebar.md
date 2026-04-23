@@ -1,0 +1,30 @@
+# 📚 Data Engineering Wiki
+
+## 🧭 Overview
+- [[Home]]
+- [[Data Engineering Architecture]]
+
+---
+
+🏗️ Core Concepts
+[[ETL vs ELT]]
+[[Data Pipelines]]
+[[Batch Processing]]
+[[Real-Time Streaming]]
+[[Data Modeling]]
+
+---
+
+## 🗄️ Databases & Storage
+- [[SQL Databases]]
+- [[NoSQL Databases]]
+- [[Data Warehouses]]
+- [[Data Lakes]]
+- [[Lakehouse Architecture]]
+
+# 🧱 Table Formats
+- [[Delta Table]]
+- [[Apache Iceberg]]
+- [[Apache Hudi]]
+- [[Parquet Tables]]
+- [[Managed vs External Tables]]
