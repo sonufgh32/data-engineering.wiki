@@ -26,5 +26,5 @@
   - [[Databricks Delta Lake]]
   - [[Apache Iceberg]]
   - [[Apache Hudi]]
-- [[Parquet Tables]]
+- [[Apache Hudi File Structure]]
 - [[Managed vs External Tables]]
