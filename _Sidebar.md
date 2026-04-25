@@ -21,7 +21,7 @@
 - [[Data Lakes]]
 - [[Lakehouse Architecture]]
 
-# 🧱 Table Formats
+## 🧱 Table Formats
 - [[Delta Table Format]]
   - [[Databricks Delta Lake]]
   - [[Apache Iceberg]]
@@ -29,5 +29,5 @@
 - [[Apache Hudi File Structure]]
 - [[Managed vs External Tables]]
 
-☁️ AWS
+## ☁️ AWS
 [[Athena]]
