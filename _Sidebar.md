@@ -28,3 +28,6 @@
   - [[Apache Hudi]]
 - [[Apache Hudi File Structure]]
 - [[Managed vs External Tables]]
+
+☁️ AWS
+[[Athena]]
