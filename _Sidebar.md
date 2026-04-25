@@ -30,4 +30,4 @@
 - [[Managed vs External Tables]]
 
 ## ☁️ AWS
-[[Athena]]
+- [[Athena]]
